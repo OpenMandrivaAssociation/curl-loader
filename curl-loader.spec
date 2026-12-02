@@ -24,7 +24,7 @@ HTTP/HTTPS and FTP/FTPS clients, each with its own source IP-address.
 %prep
 %setup -q
 #patch0 -p0 -b .link
-%patch1 -p0
+%patch 1 -p0
 
 %build
 sed -i -e 's|-mmmx -msse||' -e 's|./lib/libcares.a|/usr/lib64/libcares.so|' -e 's|./lib/libcurl.a|/usr/lib64/libcurl.so|' -e 's|./lib/libevent.a|/usr/lib64/libevent.so|' Makefile
